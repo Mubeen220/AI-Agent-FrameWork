@@ -1,0 +1,22 @@
+[
+ {"q": "add 5 and 22", "tool": "add", "args": {"a": 5, "b": 22}},
+ {"q": "What is 48 times 17?", "tool": "multiply", "args": {"a": 48, "b": 17}},
+ {"q": "multiply 50 by 10", "tool": "multiply", "args": {"a": 50, "b": 10}},
+ {"q": "what is 5 plus 7", "tool": "add", "args": {"a": 5, "b": 7}},
+ {"q": "I had 250 rupees and spent 85. How much is left?", "tool": "subtract", "args": {"a": 250, "b": 85}},
+ {"q": "Split 144 apples equally between 12 people", "tool": "divide", "args": {"a": 144, "b": 12}},
+ {"q": "What is the sum of 3.5 and 4.25?", "tool": "add", "args": {"a": 3.5, "b": 4.25}},
+ {"q": "Take 19 away from 100", "tool": "subtract", "args": {"a": 100, "b": 19}},
+ {"q": "A box holds 24 pens. How many pens are in 15 boxes?", "tool": "multiply", "args": {"a": 24, "b": 15}},
+ {"q": "time in Tokyo", "tool": "get_current_time", "args": {"city": "tokyo"}},
+ {"q": "What is the time in Paris right now?", "tool": "get_current_time", "args": {"city": "paris"}},
+ {"q": "time dubai", "tool": "get_current_time", "args": {"city": "dubai"}},
+ {"q": "Is it morning or night in Sydney at the moment?", "tool": "get_current_time", "args": {"city": "sydney"}},
+ {"q": "What's the clock showing in Islamabad?", "tool": "get_current_time", "args": {"city": "islamabad"}},
+ {"q": "Look up Alan Turing on Wikipedia", "tool": "search_wikipedia", "args": {"topic": "alan turing"}},
+ {"q": "Find me a summary about photosynthesis", "tool": "search_wikipedia", "args": {"topic": "photosynthesis"}},
+ {"q": "Hello, how are you?", "tool": null},
+ {"q": "Write a one-line birthday wish for my friend", "tool": null},
+ {"q": "Thanks, that was helpful!", "tool": null},
+ {"q": "Sometimes I add 2 sugars and 3 spoons of milk to my tea. Is that a nice drink?", "tool": null}
+]

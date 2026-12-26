@@ -1,0 +1,350 @@
+{
+ "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+ "questions": 20,
+ "keyword_correct": 6,
+ "model_correct": 19,
+ "seconds_per_decision": 4.5,
+ "rows": [
+  {
+   "question": "add 5 and 22",
+   "expected": "add",
+   "keyword": [
+    "add",
+    {
+     "a": 5.0,
+     "b": 22.0
+    }
+   ],
+   "keyword_ok": true,
+   "model": [
+    "add",
+    {
+     "a": 5,
+     "b": 22
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "What is 48 times 17?",
+   "expected": "multiply",
+   "keyword": [
+    "get_current_time",
+    {
+     "city": "London"
+    }
+   ],
+   "keyword_ok": false,
+   "model": [
+    "multiply",
+    {
+     "a": 48,
+     "b": 17
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "multiply 50 by 10",
+   "expected": "multiply",
+   "keyword": [
+    "multiply",
+    {
+     "a": 50.0,
+     "b": 10.0
+    }
+   ],
+   "keyword_ok": true,
+   "model": [
+    "multiply",
+    {
+     "a": 50,
+     "b": 10
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "what is 5 plus 7",
+   "expected": "add",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "add",
+    {
+     "a": 5,
+     "b": 7
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "I had 250 rupees and spent 85. How much is left?",
+   "expected": "subtract",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "subtract",
+    {
+     "a": 250,
+     "b": 85
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Split 144 apples equally between 12 people",
+   "expected": "divide",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "divide",
+    {
+     "a": 144,
+     "b": 12
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "What is the sum of 3.5 and 4.25?",
+   "expected": "add",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "add",
+    {
+     "a": 3.5,
+     "b": 4.25
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Take 19 away from 100",
+   "expected": "subtract",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "subtract",
+    {
+     "a": 100,
+     "b": 19
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "A box holds 24 pens. How many pens are in 15 boxes?",
+   "expected": "multiply",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "multiply",
+    {
+     "a": 24,
+     "b": 15
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "time in Tokyo",
+   "expected": "get_current_time",
+   "keyword": [
+    "get_current_time",
+    {
+     "city": "tokyo"
+    }
+   ],
+   "keyword_ok": true,
+   "model": [
+    "get_current_time",
+    {
+     "city": "Tokyo"
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "What is the time in Paris right now?",
+   "expected": "get_current_time",
+   "keyword": [
+    "get_current_time",
+    {
+     "city": "paris right now"
+    }
+   ],
+   "keyword_ok": false,
+   "model": [
+    "get_current_time",
+    {
+     "city": "Paris"
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "time dubai",
+   "expected": "get_current_time",
+   "keyword": [
+    "get_current_time",
+    {
+     "city": "London"
+    }
+   ],
+   "keyword_ok": false,
+   "model": [
+    "get_current_time",
+    {
+     "city": "dubai"
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Is it morning or night in Sydney at the moment?",
+   "expected": "get_current_time",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "get_current_time",
+    {
+     "city": "Sydney"
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "What's the clock showing in Islamabad?",
+   "expected": "get_current_time",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "get_current_time",
+    {
+     "city": "Islamabad"
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Look up Alan Turing on Wikipedia",
+   "expected": "search_wikipedia",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "search_wikipedia",
+    {
+     "topic": "Alan Turing"
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Find me a summary about photosynthesis",
+   "expected": "search_wikipedia",
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": false,
+   "model": [
+    "search_wikipedia",
+    {
+     "topic": "photosynthesis"
+    }
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Hello, how are you?",
+   "expected": null,
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": true,
+   "model": [
+    null,
+    {}
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Write a one-line birthday wish for my friend",
+   "expected": null,
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": true,
+   "model": [
+    null,
+    {}
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Thanks, that was helpful!",
+   "expected": null,
+   "keyword": [
+    null,
+    {}
+   ],
+   "keyword_ok": true,
+   "model": [
+    null,
+    {}
+   ],
+   "model_ok": true
+  },
+  {
+   "question": "Sometimes I add 2 sugars and 3 spoons of milk to my tea. Is that a nice drink?",
+   "expected": null,
+   "keyword": [
+    "add",
+    {
+     "a": 2.0,
+     "b": 3.0
+    }
+   ],
+   "keyword_ok": false,
+   "model": [
+    "add",
+    {
+     "a": 2,
+     "b": 3
+    }
+   ],
+   "model_ok": false
+  }
+ ]
+}
